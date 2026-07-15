@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ask Me Anything</title>
+    <style>
+        body {
+          font-family: Arial, sans-serif;
+          background-color: #f4f6f8;
+          margin: 0;
+          padding: 0;
+        }
+
+        .container {
+          max-width: 600px;
+          margin: 80px auto;
+          background: #ffffff;
+          padding: 32px;
+          border-radius: 12px;
+          box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+          margin-bottom: 16px;
+          color: #222;
+        }
+
+        label {
+          display: block;
+          margin-bottom: 8px;
+          font-weight: 600;
+        }
+
+        input[type="text"] {
+          width: 100%;
+          padding: 12px;
+          font-size: 16px;
+          border: 1px solid #ccc;
+          border-radius: 8px;
+          margin-bottom: 12px;
+          box-sizing: border-box;
+        }
+
+        .note {
+          font-size: 14px;
+          color: #b45309;
+          background: #fff7ed;
+          border: 1px solid #fdba74;
+          padding: 10px 12px;
+          border-radius: 8px;
+          margin-bottom: 20px;
+        }
+
+        button {
+          background-color: #2563eb;
+          color: white;
+          border: none;
+          padding: 12px 20px;
+          font-size: 16px;
+          border-radius: 8px;
+          cursor: pointer;
+        }
+
+        button:hover {
+          background-color: #1d4ed8;
+        }
+
+        .response {
+          margin-top: 20px;
+          padding: 12px;
+          border-radius: 8px;
+          display: none;
+        }
+
+        .response.success {
+          display: block;
+          background-color: #ecfdf5;
+          color: #065f46;
+          border: 1px solid #10b981;
+        }
+
+        .response.error {
+          display: block;
+          background-color: #fef2f2;
+          color: #991b1b;
+          border: 1px solid #ef4444;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Ask me anything</h1>
+
+    <form id="askForm">
+        <label for="question">Enter your question</label>
+        <input
+                type="text"
+                id="question"
+                name="question"
+                placeholder="Type your question here"
+                required
+        />
+
+        <div class="note">
+            You can fetch data only until Jan 2025
+        </div>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <div id="responseMessage" class="response"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
